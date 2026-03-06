@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "FB Grow — Posting Schedule & Engagement Reminders",
+  "author": "Mark Relles",
+  "extension_url": "",
+  "version": "1.0.0",
+  "description": "Boost your Facebook organic reach with smart posting schedules and engagement reminders.",
+  "permissions": ["alarms", "notifications", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
